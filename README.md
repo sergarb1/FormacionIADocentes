@@ -4,7 +4,7 @@
 
 🌐 **Web del proyecto:** [👉 sergarb1.github.io/FormacionIADocentes 👈](https://sergarb1.github.io/FormacionIADocentes)
 
-🎯 6 presentaciones · 📊 124 diapositivas · 🎙️ Audio narrado · 🔊 Se puede silenciar · 📄 PDF imprimible · 🧑‍🏫 De básico a avanzado
+🎯 6 presentaciones · 📊 128 diapositivas · 🎙️ Audio narrado · 🔊 Se puede silenciar · 📄 PDF imprimible · 🧑‍🏫 De básico a avanzado
 
 > ✨ **Hecho con Freebuff (freebuff.com) + OpenCode (opencode.ai) + Slidev (sli.dev)** — un flujo de trabajo gratuito y replicable, explicado paso a paso en [`AGENTS.md`](AGENTS.md). Las diapositivas están escritas en Markdown (Slidev) en lugar de HTML+Reveal.js.
 
@@ -19,7 +19,7 @@
 | 3 | [👉 Crear imágenes educativas con IA 👈](https://sergarb1.github.io/FormacionIADocentes/03-crear-imagenes-educativas/) | 🌿 Intermedio | 35 | Ilustraciones científicas, mapas conceptuales, infografías, worksheets y materiales visuales con prompts detallados para cualquier materia y nivel | Quien crea recursos visuales sin saber diseñar |
 | 4 | [👉 Infografías con IA + Canva Capas Mágicas 👈](https://sergarb1.github.io/FormacionIADocentes/04-infografias-ia-canva/) | 🌿 Intermedio | 22 | Flujo completo: IA genera fondos y elementos, Canva separa objetos automáticamente, tú personalizas y maquetas | Quien quiere infografías profesionales sin saber diseño |
 | 5 | [👉 NotebookLM para docentes 👈](https://sergarb1.github.io/FormacionIADocentes/05-notebooklm/) | 🌳 Avanzado | 18 | Asistente de investigación con IA: subir fuentes, preguntas con citas, resúmenes, guías de estudio, podcasts, flashcards y quizzes | Quien investiga, prepara materiales o trabaja con documentos |
-| 6 | [👉 Código con IA en la terminal 👈](https://sergarb1.github.io/FormacionIADocentes/06-codigo-cli-ia/) | 🌳 Avanzado | 20 | OpenCode + Freebuff: herramientas gratuitas open source que crean materiales educativos (circulares, horarios, exámenes, JQuery… interactuables) sin saber programar | Quien quiere crear HTML interactivos describiéndolos |
+| 6 | [👉 Código con IA en la terminal 👈](https://sergarb1.github.io/FormacionIADocentes/06-codigo-cli-ia/) | 🌳 Avanzado | 24 | OpenCode y Freebuff: cómo instalarlos, referenciar ficheros con @, modo plan y modo build, skills y AGENTS.md — con 8 ejemplos reales (circulares, horarios, exámenes…) sin saber programar | Quien quiere crear HTML interactivos describiéndolos |
 
 ### 🌱 Niveles
 

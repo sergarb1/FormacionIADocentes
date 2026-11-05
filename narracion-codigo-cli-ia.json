@@ -1,106 +1,126 @@
 {
   "_voice": "es-ES-AlvaroNeural",
-  "_note": "Narración para 'Asistentes de código con IA para docentes'",
+  "_note": "Narración para 'Asistentes de código con IA para docentes' (24 diapositivas)",
   "slides": [
     {
       "id": 0,
       "title": "Portada",
-      "text": "Bienvenidos a Asistentes de código con IA para docentes, con OpenCode y Freebuff. En este vídeo descubrirás herramientas de asistentes de código que usas desde la terminal, para crear materiales educativos sin saber programar: describes lo que necesitas en lenguaje natural y ellas lo generan. El foco estará en OpenCode, que es gratuita, open source y sin límites de uso, y en Freebuff, que tiene una capa gratuita muy accesible. Las herramientas crean documentos, presentaciones, horarios, correos web y aplicaciones sencillas a partir de tus descripciones. Empezamos."
+      "text": "Bienvenidos a Asistentes de código con IA para docentes, con OpenCode y Freebuff. En este vídeo aprenderás a instalar y usar agentes de código desde la terminal para crear materiales educativos sin saber programar: describes lo que necesitas en lenguaje natural y ellos lo generan. Veremos cómo referenciar tus propios ficheros, cómo funcionan el modo plan y el modo build, qué son los skills y el archivo AGENTS.md, y terminaremos con ocho ejemplos reales. Empezamos."
     },
     {
       "id": 1,
-      "title": "Panorama general",
-      "text": "Herramientas que usas desde la terminal para crear materiales educativos sin saber programar. Les describes lo que necesitas y ellas lo generan. Hay cuatro opciones principales: OpenCode, gratuita, open source y sin límites; Codex CLI, de OpenAI; Freebuff, gratuita con una capa generosa sin instalar nada; y Claude Code, de Anthropic."
+      "title": "Qué es un agente",
+      "text": "¿Qué es un agentede código? Una inteligencia artificial que no solo chatea: lee y escribe ficheros de tu carpeta y ejecuta comandos mientras tú la diriges desde la terminal. Hay dos protagonistas: OpenCode, gratuita y open source, con modos plan y build; y Freebuff, un agente gratis financiado con anuncios, disponible en terminal, escritorio y web. También existen Codex CLI, de OpenAI, y Claude Code, de Anthropic, con capa gratuita limitada, pero aquí nos centramos en las dos gratuitas de verdad. El recorrido será: instalar, usar, referenciar ficheros, plan y build, skills, y ocho ejemplos."
     },
     {
       "id": 2,
       "title": "OpenCode en detalle",
-      "text": "OpenCode es la opción recomendada por ser gratuita con límites muy amplios y open source. Tiene skills integrados que son instrucciones especializadas para crear presentaciones, documentos, juegos y más. Dispone de modo agente autónomo que crea y modifica archivos por sí mismo. Usa modelos potentes como DeepSeek y está en constante mejora."
+      "text": "OpenCode es la opción recomendada. Es gratuita y open source, sin cuota de uso. Trabaja en tu carpeta: la abres donde tienes tus materiales y crea, edita y organiza ficheros por ti. Tiene modo plan y modo build: primero propone sin tocar nada y luego ejecuta cuando tú lo apruebas. Sus skills son instrucciones especializadas para presentaciones, documentos, horarios o juegos. Tú eliges el modelo: DeepSeek, GPT, Claude y más. Y tiene comunidad activa con mejoras cada semana."
     },
     {
       "id": 3,
-      "title": "Comparativa rápida",
-      "text": "Comparativa rápida en cuatro diapositivas. OpenCode es la recomendada: es open source, tiene skills y modo agente autónomo. Freebuff destaca por su capa gratuita en el navegador, sin instalación. Codex CLI, de OpenAI, es buena para código. Claude Code, de Anthropic, es excelente con contexto largo. Recuerda: ninguna es mágica. Todas asignan límites de uso en la capa gratuita y pueden cometer errores. El criterio docente sigue siendo el ingrediente esencial."
+      "title": "Freebuff agente",
+      "text": "Freebuff no es una web de chat: es un agente de código que se instala y trabaja con tus ficheros, igual que OpenCode. Se instala con npm instalando el paquete freebuff, y luego ejecutas freebuff dentro de tu carpeta de materiales. También tiene app de escritorio y versión en el navegador. Su diferencia: usa agentes especializados, unos planifican, otros editan y otros revisan el resultado. Es gratis sin clave de API, financiado con anuncios, con un cupo diario de unas cinco horas de modelos. Admite subir PDFs, imágenes, audio y vídeo."
     },
     {
       "id": 4,
-      "title": "Cómo usar OpenCode",
-      "text": "Usar OpenCode es muy sencillo. Primero lo instalas con npm install -g arroba opencode CLI. Segundo, inicias el programa en tu carpeta de materiales. Tercero, le pides lo que necesitas en lenguaje natural, como un horario de clases o una circular para familias. Cuarto, puedes usar skills especializados. Quinto, puedes modificar el resultado sobre la marcha. Y sexto, ves el resultado en tu navegador."
+      "title": "Comparativa",
+      "text": "Comparativa rápida entre OpenCode y Freebuff. Ambas son gratuitas: OpenCode es open source y Freebuff se financia con anuncios. Ambas se instalan con npm y trabajan en tu carpeta desde la terminal. OpenCode referencia ficheros con la arroba, Freebuff los lee solo dentro de tu proyecto. Las dos tienen modo plan y modo build, o agentes de planificación y edición, y las dos admiten skills e instrucciones permanentes. En OpenCode eliges el proveedor del modelo; Freebuff trae un catálogo incluido sin necesidad de clave. Y por si acaso, también existen Codex CLI y Claude Code con capa gratuita limitada."
     },
     {
       "id": 5,
-      "title": "Skills de OpenCode",
-      "text": "Los skills son el superpoder de OpenCode. Son instrucciones especializadas que le dicen a la herramienta cómo comportarse para cada tarea, como tener un experto en cada materia. Hay skills para documentos bonitos como circulares y diplomas, presentaciones con Reveal.js, worksheets o fichas imprimibles, horarios y cuadrantes, correos electrónicos, aplicaciones web, juegos educativos y sitios web completos."
+      "title": "Instalar",
+      "text": "Paso uno: instalar los agentes. El único requisito es Node.js, gratuito desde nodejs.org para Windows, Mac o Linux. Después, para OpenCode abres la terminal y ejecutas npm install -g opencode-ai, y compruebas con opencode --version. Para Freebuff es npm install -g freebuff y freebuff --version. Si imprime la versión, está instalado. En la primera ejecución te identificas: en OpenCode con opencode auth login eliges dónde sacar el modelo, hay opciones gratuitas; en Freebuff solo necesitas cuenta de Google, sin tarjeta. Si el comando falla, casi siempre es porque Node.js no está bien instalado."
     },
     {
       "id": 6,
-      "title": "Codex CLI",
-      "text": "Codex CLI es la herramienta de OpenAI. Se instala con npm y necesita una clave de API. Es muy bueno generando código estructurado, ideal si ya tienes clave de OpenAI. La capa gratuita tiene límite de tokens, por lo que para uso intensivo necesitas plan de pago. Puedes subir PDFs e imágenes para que los use como contexto."
+      "title": "Abrir el agente",
+      "text": "Paso dos: abrir el agente en tu carpeta. Crea tu carpeta de materiales con mkdir y entra en ella con cd. Ahí dentro ejecuta opencode, o freebuff si prefieres el otro agente. Se abre la terminal interactiva: escribe tu primer pedido, por ejemplo, crea una circular para las familias en HTML imprimible sobre la excursión del viernes, con logo y firma. El agente lee tu carpeta, propone, crea el fichero y te dice dónde lo deja. Regla de oro: lanza el agente siempre dentro de la carpeta del material; si no, no sabrá dónde guardar nada."
     },
     {
       "id": 7,
-      "title": "Freebuff + OpenCode (gratis)",
-      "text": "Y aquí está tu alternativa gratuita sin instalar nada: Freebuff, junto con OpenCode. OpenCode es la opción recomendada: gratuita, open source, con skills y sin límites. Y Freebuff funciona desde el navegador, con una capa gratuita muy generosa. Puedes empezar escribiendo algo tan simple como: crea una ficha de verbos irregulares en PDF para inglés de nivel B1, con el logo del centro. Además, Freebuff admite subir archivos: PDF, imágenes, audio y vídeo, ideal para reutilizar materiales existentes. Consejo: empieza con pedidos cortos, revisa la salida y refina la descripción paso a paso."
+      "title": "Referenciar ficheros",
+      "text": "Paso tres: referenciar tus ficheros con la arroba. Para que el agente use tus materiales, menciónalos con el símbolo arroba: se busca mientras escribes y su contenido entra en la conversación. Por ejemplo, resume arroba apuntes-de-clase punto pdf y crea una ficha; o coge la plantilla de arroba plantillas barra y genera una nueva. Puedes referenciar ficheros sueltos, carpetas enteras, y arrastrar imágenes a la terminal. También puedes pegar texto directamente. Ojo: el agente solo abre lo que referencias, así que si no le pasas el PDF, no sabrá su contenido y se lo inventará."
     },
     {
       "id": 8,
-      "title": "Claude Code",
-      "text": "Claude Code es la herramienta de Anthropic. Se instala con npm y necesita una clave de API. Es excelente analizando contexto largo y generando materiales detallados. Su capa gratuita es la más restrictiva, por lo que para uso continuado requiere suscripción. Acepta PDFs largos gracias a su amplia ventana de contexto."
+      "title": "Plan y build",
+      "text": "Paso cuatro: modo plan y modo build. OpenCode trabaja en dos modos y alternas con las teclas Shift más Tab, o escribiendo slash plan. En modo plan solo lee, analiza y propone: no toca ni un fichero, porque los permisos están denegados. Es ideal para pedir un plan o comparar opciones. En modo build sí escribe ficheros y ejecuta comandos, y solo entra cuando el plan te convence y le dices adelante. El ciclo recomendado: pide la estrategia en plan, lee la propuesta, cambia a build, di adelante y revisa el resultado. Si no quieres sorpresas, empieza siempre en plan: nada se modifica hasta que tú lo autorizas."
     },
     {
       "id": 9,
+      "title": "Ciclo plan build",
+      "text": "Veámoslo con un ejemplo real del ciclo plan y build. Primero, en modo plan, escribes: quiero un examen de fracciones para primero de la ESO con solucionario; antes de crear nada, explícame qué ficheros harías y cómo. El agente responde sin tocar nada: haría dos ficheros, examen punto html con portada y diez preguntas, y solucionario punto html. ¿Quieres que empiece? Tú lees, corriges y decides. Después cambias a modo build y dices: adelante, añade espacio para nombre y fecha en la portada y que sea en blanco y negro. Los ficheros aparecen en tu carpeta, listos para abrir en el navegador. Si algo no te gusta, vuelves a plan y ajustas antes de regenerar."
+    },
+    {
+      "id": 10,
+      "title": "Qué son los skills",
+      "text": "Paso cinco: qué son los skills. Un skill es un archivo de instrucciones que le dice al agente cómo comportarse para una tarea concreta, como un experto al que llamas cuando lo necesitas. Se cargan bajo demanda: no pesan en cada mensaje, el agente los activa cuando la tarea coincide. Estandarizan el resultado: mismo estilo, estructura y tono cada vez, sin repetirlo todo en el prompt. Se reutilizan y comparten: viven en tu proyecto, así que si se lo pasas a un compañero con la carpeta, él también tiene tus skills. Y no confundas: el skill es el especialista puntual, el AGENTS.md son las normas de la casa."
+    },
+    {
+      "id": 11,
+      "title": "Catálogo skills",
+      "text": "Estos son los skills de ejemplo para docentes. Documentos bonitos: circulares, cartas a familias, autorizaciones, certificados y diplomas en HTML imprimible. Presentaciones con estructura limpia y audio narrado. Worksheets o fichas imprimibles A4 con ejercicios y solucionario. Horarios y cuadrantes de guardias. Correos y comunicaciones. Aplicaciones web como registro de notas o control de asistencia. Juegos educativos: quizzes, memory, sopa de letras. Y webs educativas completas con navegación. La forma de pedirlo: carga el skill de horarios y genera un cuadrante A3 para ocho profesores."
+    },
+    {
+      "id": 12,
+      "title": "AGENTS.md",
+      "text": "Tus instrucciones permanentes viven en el archivo AGENTS.md, en la raíz de tu carpeta. Son las normas que el agente lee siempre: estilo, tono, formato y reglas. Se crea con el comando slash init, que lo redacta leyendo tu carpeta. Ventajas: le dices una vez cómo quieres que trabaje y lo aplica siempre; puedes añadir tus propios skills; viaja con la carpeta, así que lo compartes con otros docentes y conserva tus reglas; y es el manual del profesor del proyecto: cualquier persona o inteligencia artificial lo entiende. Este proyecto, por ejemplo, tiene un AGENTS.md con los pasos para crear presentaciones, generar el índice y narrar el audio."
+    },
+    {
+      "id": 13,
+      "title": "Comandos y errores",
+      "text": "Comandos útiles y errores comunes. Los comandos: slash init crea o mejora el AGENTS.md; Shift más Tab alterna entre plan y build; Escape corta una respuesta larga; slash new empieza una conversación limpia; y slash help lista todos los comandos. Sobre permisos: el agente te pide confirmación antes de borrar o ejecutar algo sensible, y puedes rechazar si no lo tienes claro. Los errores típicos: salirse de la carpeta, no usar la arroba y que se invente tus PDFs, pedir todo de golpe y obtener resultados genéricos, o saltarse el plan. Buenas prácticas: pide en plan, aprueba en build, un material por conversación, guarda los prompts que funcionaron y revisa siempre el fichero antes de imprimir."
+    },
+    {
+      "id": 14,
       "title": "Ejemplo circular",
       "text": "Primer ejemplo: usar OpenCode para generar una circular para familias sobre una excursión al museo de ciencias. El prompt incluye todos los detalles como fecha, hora, precio y qué llevar. El resultado es un HTML imprimible con aspecto profesional, logo del centro, espacio para firma y tono cercano pero formal."
     },
     {
-      "id": 10,
+      "id": 15,
       "title": "Ejemplo horario",
       "text": "Segundo ejemplo: generar un horario de clases semanal con OpenCode. El prompt pide cinco columnas de lunes a viernes, siete filas de ocho treinta a catorce treinta, la franja del patio marcada, asignaturas con colores por materia y el nombre del alumno. El resultado es un horario bonito, limpio y listo para plastificar."
     },
     {
-      "id": 11,
+      "id": 16,
       "title": "Ejemplo email",
       "text": "Tercer ejemplo: generar un email HTML para comunicar una reunión general a las familias. El prompt incluye fecha, lugar, orden del día y enlace a formulario de confirmación. El resultado es un correo responsive que se ve bien en móvil y escritorio, con tono cercano y profesional."
     },
     {
-      "id": 12,
+      "id": 17,
       "title": "Ejemplo registro notas",
       "text": "Cuarto ejemplo: crear un registro de notas interactivo en HTML y JavaScript. La aplicación permite añadir alumnos, introducir notas de tres evaluaciones, calcula la media automáticamente, muestra color verde si aprueban y rojo si suspenden, y permite exportar a CSV. Los datos se guardan en el navegador y funciona sin conexión a internet."
     },
     {
-      "id": 13,
+      "id": 18,
       "title": "Ejemplo cuadrante guardias",
       "text": "Quinto ejemplo: generar un cuadrante de guardias semanal para ocho profesores. El prompt especifica que no puede coincidir el mismo profesor en dos horas seguidas e incluye colores por tipo de guardia. El resultado es un HTML imprimible en formato A3 apaisado, claro y profesional."
     },
     {
-      "id": 14,
+      "id": 19,
       "title": "Ejemplo quiz",
       "text": "Sexto ejemplo: crear un quiz interactivo sobre los planetas del sistema solar para quinto de primaria. El juego tiene diez preguntas con cuatro opciones, feedback visual de verde para acierto y rojo para fallo, puntuación final con mensaje motivador y barra de progreso. El diseño es espacial con fondo oscuro y estrellas."
     },
     {
-      "id": 15,
+      "id": 20,
       "title": "Ejemplo examen",
       "text": "Séptimo ejemplo: generar un examen de matemáticas sobre fracciones para primero de la ESO. Incluye diez preguntas de distintos tipos, portada con datos del alumno, paginación y una versión separada para el profesor con el solucionario. El diseño es limpio, profesional y fotocopiable en blanco y negro."
     },
     {
-      "id": 16,
+      "id": 21,
       "title": "Ejemplo diploma",
       "text": "Octavo ejemplo: crear un diploma personalizable en HTML para final de curso. El diseño es estilo pergamino elegante con marco dorado, espacio para el nombre del alumno, líneas de firma del tutor y del director, y logo del centro. Permite generar treinta diplomas personalizados en un minuto."
     },
     {
-      "id": 17,
+      "id": 22,
       "title": "Flujo de trabajo",
-      "text": "El flujo de trabajo con asistentes CLI sigue siempre el mismo patrón de seis pasos. Primero, describes lo que necesitas con el máximo detalle posible. Segundo, la inteligencia artificial lo genera en segundos. Tercero, revisas y evalúas críticamente el resultado. Cuarto, pides modificaciones si es necesario. Quinto, publicas o compartes el material. Y sexto, guardas el prompt para reutilizarlo en el futuro."
+      "text": "El flujo completo con agentes, ya con todo lo aprendido. Uno: en modo plan, describe y pide el plan, con el máximo detalle posible. Dos: referencia tus ficheros con la arroba, tus PDFs, plantillas o imágenes; si no se los pasas, se los inventará. Tres: en modo build, aprueba y ejecuta; el material se genera en tu carpeta. Cuatro: revisa y evalúa el resultado críticamente. Cinco: itera con los skills para mantener el estilo. Y seis: publica o comparte, y guarda los prompts que funcionaron como biblioteca para el próximo curso. Recuerda: plan para pensar, build para ejecutar, arroba para no inventar."
     },
     {
-      "id": 18,
-      "title": "Crear skills propios",
-      "text": "Una de las características más potentes de OpenCode es que puedes crear tus propios skills personalizados. Se definen en un archivo AGENTS.md en la raíz del proyecto. En ese archivo le dices a OpenCode exactamente cómo quieres que trabaje para cada tipo de tarea. Los skills incluyen la estructura, el estilo visual, el tono, el formato y ejemplos. Además, son reutilizables y se pueden compartir con otros docentes."
-    },
-    {
-      "id": 19,
+      "id": 23,
       "title": "Resumen",
-      "text": "En resumen: los asistentes de código con inteligencia artificial permiten a los docentes crear materiales educativos profesionales sin saber programar. OpenCode es la opción recomendada por ser gratuita, open source y con skills integrados; y Freebuff destaca por su capa gratuita sin instalación. Las alternativas como Codex CLI y Claude Code también son buenas opciones con capa gratuita limitada. El flujo de trabajo es siempre el mismo: describe, crea, revisa, modifica y publica. Los materiales que puedes crear incluyen documentos, presentaciones, horarios, correos, aplicaciones, juegos y exámenes."
+      "text": "En resumen: OpenCode y Freebuff son tus dos agentes gratuitos para crear materiales educativos desde la terminal. Se instalan con npm y se abren dentro de tu carpeta. Referencia tus ficheros con la arroba para que no se invente nada. Usa el modo plan para que proponga sin tocar nada, y el modo build cuando quieras que ejecute. Activa los skills y define tus reglas en el AGENTS.md con slash init. Y recuerda el ciclo: instala, abre en tu carpeta, pide en plan, ejecuta en build, revisa. Documentos, presentaciones, horarios, correos, apps, juegos y exámenes, a un mensaje de distancia."
     }
   ]
 }

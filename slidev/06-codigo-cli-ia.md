@@ -27,31 +27,23 @@ exportFilename: codigo-cli-ia
 <audio class="deck-audio" src="../audio-codigo-cli/slide01.mp3"></audio>
 
 
-<h2>🧰 Asistentes de código CLI</h2>
-<p class="sm">Herramientas que usas desde la terminal para crear materiales educativos sin saber programar. Les describes lo que necesitas y ellas lo generan.</p>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:.6em;margin-top:.2em;">
-  <div class="card" style="border-top:4px solid #10b981;text-align:center;">
-    <p style="font-size:1.3em;margin:0;">🟢</p>
-    <p><strong>OpenCode</strong></p>
-    <p class="sm">100% gratuita · Open source · Sin límites</p>
+<h2>🧰 ¿Qué es un agente de código?</h2>
+<p class="sm">Una IA que no solo chatea: <strong>lee y escribe ficheros de tu carpeta y ejecuta comandos</strong> mientras tú la diriges desde la terminal. Tú describes el material y ella lo crea.</p>
+<div class="g2">
+  <div class="card" style="border-top:4px solid #10b981;">
+    <p>🟢 <strong>OpenCode</strong></p>
+    <p class="sm">Gratuita · Open source · Funciona en tu carpeta · Con modos plan y build</p>
   </div>
-  <div class="card" style="border-top:4px solid #3b82f6;text-align:center;">
-    <p style="font-size:1.3em;margin:0;">🔵</p>
-    <p><strong>Codex CLI</strong></p>
-    <p class="sm">Capa gratuita limitada · OpenAI · Bueno para código</p>
-  </div>
-  <div class="card" style="border-top:4px solid #f59e0b;text-align:center;">
-    <p style="font-size:1.3em;margin:0;">🟡</p>
-    <p><strong>Freebuff</strong></p>
-    <p class="sm">Capa gratuita limitada · Google · Subida de archivos</p>
-  </div>
-  <div class="card" style="border-top:4px solid #8b5cf6;text-align:center;">
-    <p style="font-size:1.3em;margin:0;">🟣</p>
-    <p><strong>Claude Code</strong></p>
-    <p class="sm">Capa gratuita limitada · Anthropic · Contexto largo</p>
+  <div class="card" style="border-top:4px solid #8b5cf6;">
+    <p>🐋 <strong>Freebuff</strong></p>
+    <p class="sm">Agente gratis (con anuncios) · Terminal, escritorio y web · Agentes especializados</p>
   </div>
 </div>
-<div class="tip">🎯 Recomendada: <strong>OpenCode</strong> — gratuita, sin restricciones, en constante mejora</div>
+<div class="card" style="margin-top:.2em;border-left:3px solid #94a3b8;">
+  <p>🔎 <strong>Otras existen</strong></p>
+  <p class="sm">Codex CLI (OpenAI) y Claude Code (Anthropic) son alternativas con capa gratuita limitada. En esta presentación nos centramos en OpenCode y Freebuff: las dos gratuitas de verdad.</p>
+</div>
+<div class="tip">🗺️ Recorrido: <strong>instalar → usar → referenciar ficheros → plan y build → skills</strong> → 8 ejemplos reales</div>
 
 ---
 
@@ -62,26 +54,26 @@ exportFilename: codigo-cli-ia
 <div class="g2">
   <div>
     <div class="card" style="margin-bottom:.3em;">
-      <p>✅ <strong>100% gratuita</strong></p>
-      <p class="sm">Sin límites de uso, sin planes de pago. Open source.</p>
+      <p>✅ <strong>Gratuita y open source</strong></p>
+      <p class="sm">Software libre, sin cuota de uso. Solo necesitas una cuenta de modelo.</p>
     </div>
     <div class="card" style="margin-bottom:.3em;">
-      <p>✅ <strong>Skills integrados</strong></p>
-      <p class="sm">Instrucciones especializadas: presentaciones, documentos, juegos, web, correos, horarios…</p>
+      <p>✅ <strong>Trabaja en tu carpeta</strong></p>
+      <p class="sm">La abres donde tienes tus materiales y crea, edita y organiza ficheros por ti.</p>
     </div>
     <div class="card" style="margin-bottom:.3em;">
-      <p>✅ <strong>Modo agente autónomo</strong></p>
-      <p class="sm">Crea, modifica y gestiona archivos por sí misma. Tú solo le dices qué hacer.</p>
+      <p>✅ <strong>Modo plan y modo build</strong></p>
+      <p class="sm">Primero propone sin tocar nada; luego ejecuta cuando tú lo apruebas.</p>
     </div>
   </div>
   <div>
     <div class="card" style="margin-bottom:.3em;">
-      <p>✅ <strong>Modelo potente</strong></p>
-      <p class="sm">DeepSeek V4 y otros modelos de última generación. Resultados de alta calidad.</p>
+      <p>✅ <strong>Skills y AGENTS.md</strong></p>
+      <p class="sm">Instrucciones especializadas: presentaciones, documentos, horarios, juegos…</p>
     </div>
     <div class="card" style="margin-bottom:.3em;">
-      <p>✅ <strong>CLI + Web</strong></p>
-      <p class="sm">Terminal y próximamente interfaz web. Instalación simple con npm.</p>
+      <p>✅ <strong>Eliges el modelo</strong></p>
+      <p class="sm">DeepSeek, GPT, Claude y más. Tú decides el que prefieras en cada momento.</p>
     </div>
     <div class="card" style="margin-bottom:.3em;">
       <p>✅ <strong>Comunidad activa</strong></p>
@@ -96,239 +88,380 @@ exportFilename: codigo-cli-ia
 <audio class="deck-audio" src="../audio-codigo-cli/slide03.mp3"></audio>
 
 
-<h2>🔍 Comparativa rápida</h2>
-<pre style="font-size:.45em;"><code>╔════════════════╦══════════════╦══════════════╦══════════════╦══════════════╗
-║                ║   OpenCode   ║  Codex CLI   ║  Freebuff  ║  Claude Code ║
-╠════════════════╬══════════════╬══════════════╬══════════════╬══════════════╣
-║ Precio         ║ Gratis lim.  ║ Gratis lim.  ║ Gratis lim.  ║ Gratis lim.  ║
-║ Open source    ║      ✅      ║      ✅      ║      ❌      ║      ❌      ║
-║ Skills         ║      ✅      ║      ❌      ║      ❌      ║      ❌      ║
-║ Modo agente    ║      ✅      ║      ✅      ║      ✅      ║      ✅      ║
-║ Subir archivos ║      ✅      ║      ✅      ║      ✅      ║      ✅      ║
-║ Web scraping   ║      ✅      ║      ❌      ║      ❌      ║      ❌      ║
-║ Audio          ║      ✅      ║      ❌      ║      ❌      ║      ❌      ║
-║ Instalación    ║   npm i -g   ║  npm i -g    ║  npm i -g    ║  npm i -g    ║
-╚════════════════╩══════════════╩══════════════╩══════════════╩══════════════╝</code></pre>
+<h2>🐋 Freebuff — Un agente, no una web</h2>
+<p class="sm">Freebuff <strong>no es una web de chat</strong>: es un agente de código que se instala y trabaja con tus ficheros, igual que OpenCode. También puedes usarlo desde el navegador o la app de escritorio.</p>
+<div class="g2">
+  <div>
+    <div class="card" style="margin-bottom:.4em;">
+      <p>⚙️ <strong>Se instala como agente</strong></p>
+      <pre style="font-size:.5em;margin:.15em 0;"><code>npm install -g freebuff
+cd mis-materiales
+freebuff</code></pre>
+    </div>
+    <div class="card" style="margin-bottom:.4em;">
+      <p>🧠 <strong>Agentes especializados</strong></p>
+      <p class="sm">No usa un solo prompt: unos agentes planifican, otros editan y otros revisan el resultado.</p>
+    </div>
+  </div>
+  <div>
+    <div class="card" style="margin-bottom:.4em;">
+      <p>🆓 <strong>Gratis, sin API key</strong></p>
+      <p class="sm">Financiado con anuncios. Cupo diario generoso de uso (unas 5 horas de modelos al día).</p>
+    </div>
+    <div class="card" style="margin-bottom:.4em;">
+      <p>📎 <strong>Sube tus materiales</strong></p>
+      <p class="sm">Admite PDFs, imágenes, audio y vídeo para reutilizar lo que ya tienes.</p>
+    </div>
+    <div class="card" style="margin-bottom:.4em;">
+      <p>💡 <strong>Ejemplo</strong></p>
+      <pre style="font-size:.5em;margin:.15em 0;"><code>"Crea una ficha de verbos
+irregulares en PDF para inglés B1
+con el logo del centro"</code></pre>
+    </div>
+  </div>
+</div>
 
 ---
 
 <audio class="deck-audio" src="../audio-codigo-cli/slide04.mp3"></audio>
 
 
-<h2>🛠️ Cómo usar OpenCode</h2>
-<div class="g2">
-  <div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>1️⃣ <strong>Instalar</strong></p>
-      <pre style="font-size:.5em;margin:.15em 0;"><code>npm i -g opencode-ai</code></pre>
-<pre style="font-size:.5em;margin:.15em 0;"><code>npm i -g opencode-ai</code></pre>
-    </div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>2️⃣ <strong>Iniciar en tu carpeta</strong></p>
-      <pre style="font-size:.5em;margin:.15em 0;"><code>cd mis-materiales
-opencode</code></pre>
-    </div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>3️⃣ <strong>Pedir lo que necesitas</strong></p>
-      <pre style="font-size:.5em;margin:.15em 0;"><code>"Crea un documento bonito con el horario
-de clases para imprimir, logo del centro
-incluido"</code></pre>
-    </div>
-  </div>
-  <div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>4️⃣ <strong>Usar skills</strong></p>
-      <pre style="font-size:.5em;margin:.15em 0;"><code>"Carga el skill de documentos educativos
-y genera una circular para las familias
-sobre la excursión del viernes"</code></pre>
-    </div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>5️⃣ <strong>Modificar sobre la marcha</strong></p>
-      <pre style="font-size:.5em;margin:.15em 0;"><code>"Cambia los colores al tono azul del
-centro, pon el logo a la izquierda
-y añade un pie de página"</code></pre>
-    </div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>6️⃣ <strong>Ver resultado</strong></p>
-      <pre style="font-size:.5em;margin:.15em 0;"><code>Abre el HTML en tu navegador, imprímelo
-o compártelo con las familias</code></pre>
-    </div>
-  </div>
-</div>
+<h2>🔍 Comparativa rápida</h2>
+<table class="tbl" style="font-size:.62em;">
+  <tr><th></th><th>🟢 OpenCode</th><th>🐋 Freebuff</th></tr>
+  <tr><td><strong>Precio</strong></td><td>Gratuita (open source)</td><td>Gratuita (con anuncios)</td></tr>
+  <tr><td><strong>Instalación</strong></td><td><code>npm i -g opencode-ai</code></td><td><code>npm i -g freebuff</code></td></tr>
+  <tr><td><strong>Dónde trabaja</strong></td><td>Tu carpeta, desde la terminal</td><td>Terminal, escritorio, web y nube</td></tr>
+  <tr><td><strong>Ficheros</strong></td><td>Los lee y escribe con <code>@fichero</code></td><td>Los lee y escribe solo en tu proyecto</td></tr>
+  <tr><td><strong>Modo plan / build</strong></td><td>✅ Shift+Tab para alternar</td><td>✅ Agentes de planificación y edición</td></tr>
+  <tr><td><strong>Skills / AGENTS.md</strong></td><td>✅ Completos y personalizables</td><td>✅ Instructions y agentes propios</td></tr>
+  <tr><td><strong>Modelos</strong></td><td>Tú eliges el proveedor</td><td>Catálogo incluido, sin clave</td></tr>
+</table>
+<div class="tip" style="margin-top:.5em;">🔎 También existen <strong>Codex CLI</strong> (OpenAI) y <strong>Claude Code</strong> (Anthropic): capa gratuita limitada y requieren clave de API.</div>
 
 ---
 
 <audio class="deck-audio" src="../audio-codigo-cli/slide05.mp3"></audio>
 
 
-<h2 style="font-size:.88em;">🧠 Skills: el superpoder de OpenCode</h2>
-<p class="sm" style="margin:.02em 0; line-height:1.25;">Los <strong>skills</strong> son instrucciones especializadas que le dicen a OpenCode cómo comportarse para cada tarea. Como tener un experto en cada materia.</p>
-<div class="g2" style="margin-top:.3em;">
-  <div>
-    <div class="card" style="margin-bottom:.18em;border-left:3px solid #10b981;">
-      <p>📄 <strong>Documentos bonitos</strong></p>
-      <p class="sm" style="margin:.02em 0; line-height:1.25;">Circulares, cartas a familias, autorizaciones, certificados, diplomas en HTML imprimible</p>
-    </div>
-    <div class="card" style="margin-bottom:.18em;border-left:3px solid #3b82f6;">
-      <p>📊 <strong>Presentaciones</strong></p>
-      <p class="sm" style="margin:.02em 0; line-height:1.25;">HTML con Reveal.js, estructura limpia, diseño profesional y audio narrado</p>
-    </div>
-    <div class="card" style="margin-bottom:.18em;border-left:3px solid #f59e0b;">
-      <p>📝 <strong>Worksheets</strong></p>
-      <p class="sm" style="margin:.02em 0; line-height:1.25;">Fichas imprimibles A4 listas para fotocopiar, con ejercicios y solucionario</p>
-    </div>
-    <div class="card" style="margin-bottom:.18em;border-left:3px solid #8b5cf6;">
-      <p>📅 <strong>Horarios y cuadrantes</strong></p>
-      <p class="sm" style="margin:.02em 0; line-height:1.25;">Horarios de clase, cuadrantes de guardias, calendarios escolares, planificaciones semanales</p>
-    </div>
+<h2>🛠️ Paso 1 · Instalar los agentes</h2>
+<div class="card" style="margin-bottom:.35em;border-left:3px solid #f59e0b;">
+  <p>🧱 <strong>Requisito único: Node.js</strong></p>
+  <p class="sm">Instálalo una vez desde <code>nodejs.org</code> (gratuito, Windows/Mac/Linux). Después, todo el resto es un comando.</p>
+</div>
+<div class="g2">
+  <div class="card" style="margin-bottom:.35em;">
+    <p>🟢 <strong>Instalar OpenCode</strong></p>
+    <pre style="font-size:.5em;margin:.15em 0;"><code>npm install -g opencode-ai
+opencode --version</code></pre>
+    <p class="sm">Si imprime la versión, ya está instalada.</p>
   </div>
-  <div>
-    <div class="card" style="margin-bottom:.18em;border-left:3px solid #ec4899;">
-      <p>✉️ <strong>Correos y comunicaciones</strong></p>
-      <p class="sm" style="margin:.02em 0; line-height:1.25;">Emails a familias, circulares, newsletter del centro</p>
-    </div>
-    <div class="card" style="margin-bottom:.18em;border-left:3px solid #14b8a6;">
-      <p>📱 <strong>Aplicaciones</strong></p>
-      <p class="sm" style="margin:.02em 0; line-height:1.25;">Registro de notas, control de asistencia, generador de informes, horarios interactivos</p>
-    </div>
-    <div class="card" style="margin-bottom:.18em;border-left:3px solid #f97316;">
-      <p>🎮 <strong>Juegos educativos</strong></p>
-      <p class="sm" style="margin:.02em 0; line-height:1.25;">Quizzes, memory, arrastrar y soltar, sopa de letras en HTML+JS puro</p>
-    </div>
-    <div class="card" style="margin-bottom:.18em;border-left:3px solid #a855f7;">
-      <p>🌐 <strong>Webs educativas</strong></p>
-      <p class="sm" style="margin:.02em 0; line-height:1.25;">Miniwebs completas con navegación y multimedia para tus unidades</p>
-    </div>
+  <div class="card" style="margin-bottom:.35em;">
+    <p>🐋 <strong>Instalar Freebuff</strong></p>
+    <pre style="font-size:.5em;margin:.15em 0;"><code>npm install -g freebuff
+freebuff --version</code></pre>
+    <p class="sm">También hay app de escritorio en freebuff.com/desktop.</p>
   </div>
 </div>
-<div class="tip" style="margin-top:-.5em; padding:.15em .6em;">🎯 "Carga el skill de [nombre]" — Pruébalo con: documentos, horarios, correos, juegos</div>
+<div class="card" style="margin-bottom:.35em;">
+  <p>🔑 <strong>Primera ejecución: identificarte</strong></p>
+  <p class="sm">OpenCode: <code>opencode auth login</code> y eliges dónde sacar el modelo (hay opciones gratuitas). Freebuff: solo cuenta de Google, sin tarjeta.</p>
+</div>
+<div class="tip">✅ Comprueba siempre con <code>--version</code>: si falla, Node.js no está bien instalado.</div>
 
 ---
 
 <audio class="deck-audio" src="../audio-codigo-cli/slide06.mp3"></audio>
 
 
-<h2>🔵 Codex CLI (OpenAI)</h2>
+<h2>📂 Paso 2 · Abrir el agente en tu carpeta</h2>
 <div class="g2">
   <div>
     <div class="card" style="margin-bottom:.4em;">
-      <p>⚙️ <strong>Instalación</strong></p>
-      <pre style="font-size:.5em;margin:.15em 0;"><code>npm install -g @openai/codex</code></pre>
-<pre style="font-size:.5em;margin:.15em 0;"><code>npm install -g @openai/codex</code></pre>
+      <p>1️⃣ <strong>Crea tu carpeta de materiales</strong></p>
+      <pre style="font-size:.5em;margin:.15em 0;"><code>mkdir mis-materiales
+cd mis-materiales</code></pre>
     </div>
     <div class="card" style="margin-bottom:.4em;">
-      <p>🔑 <strong>API Key</strong></p>
-      <p class="sm">Necesitas clave OpenAI. Capa gratuita con límite de tokens.</p>
-    </div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>💪 <strong>Lo mejor</strong></p>
-      <p class="sm">Muy bueno generando código estructurado. Ideal si ya tienes API key.</p>
+      <p>2️⃣ <strong>Lanza el agente ahí dentro</strong></p>
+      <pre style="font-size:.5em;margin:.15em 0;"><code>opencode</code></pre>
+      <p class="sm">Se abre la terminal interactiva. Lo mismo con <code>freebuff</code>.</p>
     </div>
   </div>
   <div>
     <div class="card" style="margin-bottom:.4em;">
-      <p>⚠️ <strong>Límites gratis</strong></p>
-      <p class="sm">La capa gratuita tiene límite de tokens. Para uso intensivo necesitas plan de pago.</p>
+      <p>3️⃣ <strong>Escribe tu primer pedido</strong></p>
+      <pre style="font-size:.5em;margin:.15em 0;"><code>"Crea una circular para las familias
+en HTML imprimible sobre la excursión
+del viernes, con logo y firma"</code></pre>
     </div>
     <div class="card" style="margin-bottom:.4em;">
-      <p>💡 <strong>Ejemplo de uso</strong></p>
-      <pre style="font-size:.5em;margin:.15em 0;"><code>codex "Genera un registro de notas
-interactivo para 30 alumnos con
-media, gráfico y color verde si
-aprueban, rojo si suspenden"</code></pre>
-    </div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>📎 <strong>Subir archivos</strong></p>
-      <p class="sm">Puedes subir PDFs e imágenes para que los use como contexto.</p>
+      <p>4️⃣ <strong>Ella lee tu carpeta y trabaja</strong></p>
+      <p class="sm">Propone, crea el fichero y te dice dónde lo deja. Todo aparece en tu carpeta.</p>
     </div>
   </div>
 </div>
+<div class="tip">⚠️ <strong>Regla de oro:</strong> lanza el agente siempre DENTRO de la carpeta del material. Si no, no sabrá dónde guardar nada.</div>
 
 ---
 
 <audio class="deck-audio" src="../audio-codigo-cli/slide07.mp3"></audio>
 
 
-<h2>🐋 Freebuff + OpenCode (gratis)</h2>
+<h2>📎 Paso 3 · Referenciar tus ficheros con @</h2>
+<p class="sm">Para que el agente use <strong>tus</strong> materiales, menciónalos con <strong>@</strong>: se busca mientras escribes y su contenido entra en la conversación.</p>
 <div class="g2">
-  <div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>⚙️ <strong>Sin instalación</strong></p>
-      <p class="sm">Entra en freebuff.com y chatea: describe el material y el agente lo crea.</p>
-    </div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>🔑 <strong>Cuenta gratuita</strong></p>
-      <p class="sm">Solo hace falta una cuenta de Google. Sin tarjeta.</p>
-    </div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>💪 <strong>Lo mejor</strong></p>
-      <p class="sm">Agente conversacional que escribe código y crea webs completas desde el navegador.</p>
-    </div>
+  <div class="pc" style="margin:0;">
+    <div class="pl">📝 Sintaxis</div>
+    <pre style="font-size:.52em;border-left-color:#10b981;"><code>"Resume @apuntes-de-clase.pdf
+y crea una ficha con lo importante"
+&nbsp;
+"Coge la plantilla de @plantillas/
+y genera una nueva para 3º ESO"
+&nbsp;
+"Analiza esta foto: [arrastrar
+imagen a la terminal]"</code></pre>
+    <div class="ftr"><span class="tb op">OpenCode</span> · <span class="tb fb">Freebuff</span> · @fichero · @carpeta</div>
   </div>
-  <div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>⚠️ <strong>Límites gratis</strong></p>
-      <p class="sm">Uso diario limitado: divide el material en varias sesiones.</p>
-    </div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>💡 <strong>Ejemplo de uso</strong></p>
-      <pre style="font-size:.5em;margin:.15em 0;"><code>"Crea un horario de guardias
-para 20 profesores, de 8:00 a 15:00,
-con colores por departamento y
-legible en A3"</code></pre>
-    </div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>📎 <strong>Subir archivos</strong></p>
-      <p class="sm">Adjunta PDFs e imágenes en el chat. Ideal con materiales existentes.</p>
-    </div>
+  <div class="exp">
+    <div class="pl">💡 Qué puedes referenciar</div>
+    <ul class="exp-list">
+      <li>📄 <strong>Ficheros sueltos:</strong> @informe.pdf, @notas.csv, @horario.xlsx</li>
+      <li>📁 <strong>Carpetas enteras:</strong> @examenes/ — analiza todo lo que hay dentro</li>
+      <li>🖼️ <strong>Imágenes:</strong> arrastra el archivo a la terminal o pega desde el portapapeles</li>
+      <li>✏️ <strong>Texto pegado:</strong> copia y pega el contenido directamente en el mensaje</li>
+      <li>🚫 <strong>Solo lo que referencias:</strong> el agente no abre ficheros por su cuenta sin permiso</li>
+    </ul>
   </div>
 </div>
-
+<div class="tip">💡 Cuanto más preciso seas con <strong>@</strong>, menos se inventará: si no le pasas el PDF, no sabrá su contenido.</div>
 
 ---
 
 <audio class="deck-audio" src="../audio-codigo-cli/slide08.mp3"></audio>
 
 
-<h2>🟣 Claude Code (Anthropic)</h2>
+<h2>🎚️ Paso 4 · Modo plan y modo build</h2>
+<p class="sm">OpenCode trabaja en dos modos. Alternas con <strong>Shift + Tab</strong> (o escribiendo <code>/plan</code>).</p>
 <div class="g2">
+  <div class="card" style="border-top:4px solid #3b82f6;margin-bottom:.35em;">
+    <p>🧭 <strong>MODO PLAN — pensar antes de actuar</strong></p>
+    <p class="sm">Solo <strong>lee, analiza y propone</strong>. No toca ni un fichero (permisos denegados). Ideal para: pedir un plan, comparar opciones, que te explique qué haría.</p>
+    <pre style="font-size:.5em;margin:.15em 0;"><code>plan: "¿Qué harías para crear un
+cuadrante de guardias A3?"</code></pre>
+  </div>
+  <div class="card" style="border-top:4px solid #10b981;margin-bottom:.35em;">
+    <p>🔨 <strong>MODO BUILD — ejecutar los cambios</strong></p>
+    <p class="sm">Aquí <strong>sí escribe ficheros y ejecuta comandos</strong>. Solo entra cuando el plan te convence y le dices "adelante".</p>
+    <pre style="font-size:.5em;margin:.15em 0;"><code>build: "Adelante, créalo en
+cuadrantes/guardias-a3.html"</code></pre>
+  </div>
+</div>
+<div class="card" style="margin-bottom:.35em;border-left:3px solid #f59e0b;">
+  <p>🔁 <strong>El ciclo recomendado</strong></p>
+  <p class="sm">1. En <strong>plan</strong>: pide la estrategia · 2. Lee la propuesta y corrígela · 3. Cambia a <strong>build</strong> y di "adelante" · 4. Revisa el fichero resultante.</p>
+</div>
+<div class="tip">🛡️ <strong>Seguridad:</strong> si no quieres sorpresas, empieza SIEMPRE en plan. Nada se modifica hasta que tú lo autorizas.</div>
+
+---
+
+<audio class="deck-audio" src="../audio-codigo-cli/slide09.mp3"></audio>
+
+
+<h2>🔁 Ejemplo del ciclo plan → build</h2>
+<div class="g2" style="gap:.6em;">
+  <div class="pc" style="margin:0;">
+    <div class="pl">🧭 1 · En modo plan</div>
+    <pre style="font-size:.5em;border-left-color:#3b82f6;"><code>"Quiero un examen de fracciones
+para 1º ESO con solucionario.
+Antes de crear nada, explícame
+qué ficheros harías y cómo."</code></pre>
+    <div class="ftr"><span class="tb op">OpenCode</span> · Plan · sin tocar ficheros</div>
+  </div>
+  <div class="pc" style="margin:0;">
+    <div class="pl">💬 2 · Propuesta recibida</div>
+    <pre style="font-size:.5em;border-left-color:#94a3b8;"><code>"Haría 2 ficheros: examen.html
+(portada + 10 preguntas) y
+solucionario.html. ¿Quieres
+que empiece?"</code></pre>
+    <div class="ftr">Lees, corriges y decides</div>
+  </div>
+  <div class="pc" style="margin:0;">
+    <div class="pl">🔨 3 · En modo build</div>
+    <pre style="font-size:.5em;border-left-color:#10b981;"><code>"Adelante. Añade espacio para
+nombre y fecha en la portada,
+y que sea en blanco y negro."</code></pre>
+    <div class="ftr"><span class="tb op">OpenCode</span> · Build · crea los ficheros</div>
+  </div>
+  <div class="exp">
+    <div class="pl">✅ 4 · Resultado</div>
+    <ul class="exp-list">
+      <li>Los ficheros aparecen en tu carpeta, listos para abrir en el navegador</li>
+      <li>Si algo no te gusta, vuelves a plan y ajustas antes de regenerar</li>
+      <li>Control total: tú apruebas cada paso</li>
+    </ul>
+  </div>
+</div>
+
+---
+
+<audio class="deck-audio" src="../audio-codigo-cli/slide10.mp3"></audio>
+
+
+<h2>🧩 Paso 5 · Qué son los skills</h2>
+<p class="sm">Un <strong>skill</strong> es un fichero de instrucciones que le dice al agente <strong>cómo comportarse para una tarea concreta</strong>. Como un experto al que llamas cuando lo necesitas.</p>
+<div class="g2">
+  <div class="card" style="border-left:3px solid #10b981;margin-bottom:.3em;">
+    <p>⚡ <strong>Se cargan bajo demanda</strong></p>
+    <p class="sm">No pesan en cada mensaje: el agente los activa cuando la tarea coincide ("Carga el skill de exámenes").</p>
+  </div>
+  <div class="card" style="border-left:3px solid #3b82f6;margin-bottom:.3em;">
+    <p>🎯 <strong>Estandarizan el resultado</strong></p>
+    <p class="sm">Mismo estilo, estructura y tono cada vez, sin tener que repetirlo todo en el prompt.</p>
+  </div>
+  <div class="card" style="border-left:3px solid #f59e0b;margin-bottom:.3em;">
+    <p>🔁 <strong>Se reutilizan y comparten</strong></p>
+    <p class="sm">Viven en tu proyecto: si se lo pasas a un compañero con la carpeta, él también tiene tus skills.</p>
+  </div>
+  <div class="card" style="border-left:3px solid #8b5cf6;margin-bottom:.3em;">
+    <p>🧱 <strong>Skills vs AGENTS.md</strong></p>
+    <p class="sm">El skill es el <em>especialista</em> puntual; el AGENTS.md son las <em>normas de la casa</em> que aplican siempre.</p>
+  </div>
+</div>
+<div class="tip">💬 Forma de pedirlo: <strong>"Carga el skill de [nombre] y crea [material]"</strong> — o déjalo en el AGENTS.md y se aplicará solo.</div>
+
+---
+
+<audio class="deck-audio" src="../audio-codigo-cli/slide11.mp3"></audio>
+
+
+<h2 style="font-size:.88em;">📚 Catálogo de skills para docentes</h2>
+<div class="g2" style="margin-top:.3em;">
   <div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>⚙️ <strong>Instalación</strong></p>
-      <pre style="font-size:.5em;margin:.15em 0;"><code>npm install -g @anthropic/claude-code</code></pre>
-<pre style="font-size:.5em;margin:.15em 0;"><code>npm install -g @anthropic/claude-code</code></pre>
+    <div class="card" style="margin-bottom:.18em;border-left:3px solid #10b981;">
+      <p>📄 <strong>Documentos bonitos</strong></p>
+      <p class="sm" style="margin:.02em 0;line-height:1.25;">Circulares, cartas a familias, autorizaciones, certificados, diplomas en HTML imprimible</p>
     </div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>🔑 <strong>API Key</strong></p>
-      <p class="sm">Clave Anthropic. Capa gratuita limitada para pruebas.</p>
+    <div class="card" style="margin-bottom:.18em;border-left:3px solid #3b82f6;">
+      <p>📊 <strong>Presentaciones</strong></p>
+      <p class="sm" style="margin:.02em 0;line-height:1.25;">Slides con Slidev o Reveal.js, estructura limpia y audio narrado</p>
     </div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>💪 <strong>Lo mejor</strong></p>
-      <p class="sm">Excelente analizando contexto largo y generando materiales detallados.</p>
+    <div class="card" style="margin-bottom:.18em;border-left:3px solid #f59e0b;">
+      <p>📝 <strong>Worksheets</strong></p>
+      <p class="sm" style="margin:.02em 0;line-height:1.25;">Fichas imprimibles A4 listas para fotocopiar, con ejercicios y solucionario</p>
+    </div>
+    <div class="card" style="margin-bottom:.18em;border-left:3px solid #8b5cf6;">
+      <p>📅 <strong>Horarios y cuadrantes</strong></p>
+      <p class="sm" style="margin:.02em 0;line-height:1.25;">Horarios de clase, cuadrantes de guardias, calendarios escolares</p>
     </div>
   </div>
   <div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>⚠️ <strong>Límites gratis</strong></p>
-      <p class="sm">Capa gratuita más restrictiva. Para uso continuado requiere suscripción.</p>
+    <div class="card" style="margin-bottom:.18em;border-left:3px solid #ec4899;">
+      <p>✉️ <strong>Correos y comunicaciones</strong></p>
+      <p class="sm" style="margin:.02em 0;line-height:1.25;">Emails a familias, circulares, newsletter del centro</p>
     </div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>💡 <strong>Ejemplo de uso</strong></p>
-      <pre style="font-size:.5em;margin:.15em 0;"><code>claude "Genera un boletín de notas
-personalizado para cada alumno con
-comentarios positivos y áreas de
-mejora en HTML bonito"</code></pre>
+    <div class="card" style="margin-bottom:.18em;border-left:3px solid #14b8a6;">
+      <p>📱 <strong>Aplicaciones</strong></p>
+      <p class="sm" style="margin:.02em 0;line-height:1.25;">Registro de notas, control de asistencia, horarios interactivos</p>
     </div>
-    <div class="card" style="margin-bottom:.4em;">
-      <p>📎 <strong>Subir archivos</strong></p>
-      <p class="sm">Acepta PDFs largos. Su ventana de contexto es la más amplia del mercado.</p>
+    <div class="card" style="margin-bottom:.18em;border-left:3px solid #f97316;">
+      <p>🎮 <strong>Juegos educativos</strong></p>
+      <p class="sm" style="margin:.02em 0;line-height:1.25;">Quizzes, memory, sopa de letras en HTML+JS puro</p>
+    </div>
+    <div class="card" style="margin-bottom:.18em;border-left:3px solid #a855f7;">
+      <p>🌐 <strong>Webs educativas</strong></p>
+      <p class="sm" style="margin:.02em 0;line-height:1.25;">Miniwebs completas con navegación y multimedia para tus unidades</p>
+    </div>
+  </div>
+</div>
+<div class="tip" style="margin-top:-.5em;padding:.15em .6em;">🎯 Prueba con: <strong>"Carga el skill de horarios y genera un cuadrante A3 para 8 profesores"</strong></div>
+
+---
+
+<audio class="deck-audio" src="../audio-codigo-cli/slide12.mp3"></audio>
+
+
+<h2>🧠 Tus instrucciones permanentes: AGENTS.md</h2>
+<p class="sm">El fichero <code>AGENTS.md</code> en la raíz de tu carpeta son las <strong>normas que el agente lee siempre</strong>: estilo, tono, formato, reglas. Se crea con el comando <code>/init</code>.</p>
+<div class="g2" style="margin-top:.3em;">
+  <div class="pc" style="margin:0;">
+    <div class="pl">📝 Estructura típica</div>
+    <pre style="font-size:.5em;border-left-color:#8b5cf6;"><code># Instrucciones del proyecto
+&nbsp;
+## Estilo
+- HTML imprimible A4, colores suaves
+- Tono cercano pero formal
+&nbsp;
+## Skills
+Cuando te pidan un examen, usa el
+skill de exámenes con solucionario.
+&nbsp;
+## Reglas
+- No borres ficheros sin preguntar
+- Guarda todo en /materiales</code></pre>
+    <div class="ftr"><span class="tb op">OpenCode</span> · <span class="tb fb">Freebuff</span> · AGENTS.md</div>
+  </div>
+  <div class="exp" style="background:#f5f3ff;border-color:#e9d5ff;">
+    <div class="pl">💡 Ventajas</div>
+    <ul class="exp-list">
+      <li>✅ Le dices <strong>una vez</strong> cómo quieres que trabaje, y lo aplica siempre</li>
+      <li>✅ Crea el esqueleto con <strong>/init</strong>: el agente lo redacta leyendo tu carpeta</li>
+      <li>✅ Puedes añadir tus propios skills: documentos, juegos, horarios, exámenes</li>
+      <li>✅ Viaja con la carpeta: compártelo con otros docentes y conserva tus reglas</li>
+      <li>✅ Es el "manual del profesor" del proyecto: cualquier persona (o IA) lo entiende</li>
+    </ul>
+  </div>
+</div>
+<div class="tip">📌 <strong>Ejemplo real:</strong> este proyecto tiene un AGENTS.md con los pasos para crear presentaciones, generar el índice y narrar el audio.</div>
+
+---
+
+<audio class="deck-audio" src="../audio-codigo-cli/slide13.mp3"></audio>
+
+
+<h2>⌨️ Comandos útiles y errores comunes</h2>
+<div class="g2">
+  <div>
+    <div class="card" style="margin-bottom:.3em;">
+      <p>⌨️ <strong>Comandos y atajos</strong></p>
+      <ul class="sm" style="margin:.2em 0;padding-left:1.1em;">
+        <li><code>/init</code> — crea o mejora el AGENTS.md</li>
+        <li><code>Shift+Tab</code> — alterna plan ↔ build</li>
+        <li><code>Esc</code> — corta una respuesta larga</li>
+        <li><code>/new</code> — empieza una conversación limpia</li>
+        <li><code>/help</code> — lista todos los comandos</li>
+      </ul>
+    </div>
+    <div class="card" style="margin-bottom:.3em;">
+      <p>🛡️ <strong>Control de permisos</strong></p>
+      <p class="sm">El agente te pide confirmación antes de borrar o ejecutar algo sensible. Rechaza si no lo tienes claro.</p>
+    </div>
+  </div>
+  <div>
+    <div class="card" style="margin-bottom:.3em;border-top:3px solid #dc2626;">
+      <p>❌ <strong>Errores típicos</strong></p>
+      <ul class="sm" style="margin:.2em 0;padding-left:1.1em;">
+        <li><strong>Salirse de la carpeta:</strong> el agente no sabe dónde guardar nada</li>
+        <li><strong>No usar @:</strong> se inventa el contenido de tus PDFs</li>
+        <li><strong>Pedir todo de golpe:</strong> resultados genéricos y largos</li>
+        <li><strong>Omitir el plan:</strong> cambios inesperados en build</li>
+      </ul>
+    </div>
+    <div class="card" style="margin-bottom:.3em;border-top:3px solid #10b981;">
+      <p>✅ <strong>Buenas prácticas</strong></p>
+      <ul class="sm" style="margin:.2em 0;padding-left:1.1em;">
+        <li>Pide en plan, aprueba en build</li>
+        <li>Un material por conversación</li>
+        <li>Guarda los prompts que funcionaron</li>
+        <li>Revisa siempre el fichero antes de imprimir</li>
+      </ul>
     </div>
   </div>
 </div>
 
 ---
 
-<audio class="deck-audio" src="../audio-codigo-cli/slide09.mp3"></audio>
+<audio class="deck-audio" src="../audio-codigo-cli/slide14.mp3"></audio>
 
 
 <h2 style="font-size:1.2em;">📄 Ejemplo 1: Circular para familias</h2>
@@ -365,7 +498,7 @@ Tono cercano pero formal."</code></pre>
 
 ---
 
-<audio class="deck-audio" src="../audio-codigo-cli/slide10.mp3"></audio>
+<audio class="deck-audio" src="../audio-codigo-cli/slide15.mp3"></audio>
 
 
 <h2 style="font-size:1.2em;">📅 Ejemplo 2: Horario de clases</h2>
@@ -404,7 +537,7 @@ Que sea bonito, limpio y listo para plastificar."</code></pre>
 
 ---
 
-<audio class="deck-audio" src="../audio-codigo-cli/slide11.mp3"></audio>
+<audio class="deck-audio" src="../audio-codigo-cli/slide16.mp3"></audio>
 
 
 <h2 style="font-size:1.2em;">✉️ Ejemplo 3: Email a familias</h2>
@@ -446,7 +579,7 @@ colores del centro. Tono cercano y profesional."</code></pre>
 
 ---
 
-<audio class="deck-audio" src="../audio-codigo-cli/slide12.mp3"></audio>
+<audio class="deck-audio" src="../audio-codigo-cli/slide17.mp3"></audio>
 
 
 <h2 style="font-size:1.2em;">📊 Ejemplo 4: Registro de notas interactivo</h2>
@@ -485,7 +618,7 @@ Que funcione sin conexión a internet."</code></pre>
 
 ---
 
-<audio class="deck-audio" src="../audio-codigo-cli/slide13.mp3"></audio>
+<audio class="deck-audio" src="../audio-codigo-cli/slide18.mp3"></audio>
 
 
 <h2 style="font-size:1.2em;">📋 Ejemplo 5: Cuadrante de guardias</h2>
@@ -524,7 +657,7 @@ y profesional. Logo del centro arriba."</code></pre>
 
 ---
 
-<audio class="deck-audio" src="../audio-codigo-cli/slide14.mp3"></audio>
+<audio class="deck-audio" src="../audio-codigo-cli/slide19.mp3"></audio>
 
 
 <h2 style="font-size:1.2em;">🎮 Ejemplo 6: Quiz interactivo</h2>
@@ -564,7 +697,7 @@ Incluye datos curiosos en cada respuesta."</code></pre>
 
 ---
 
-<audio class="deck-audio" src="../audio-codigo-cli/slide15.mp3"></audio>
+<audio class="deck-audio" src="../audio-codigo-cli/slide20.mp3"></audio>
 
 
 <h2 style="font-size:1.2em;">✏️ Ejemplo 7: Examen con solucionario</h2>
@@ -604,7 +737,7 @@ Incluye:
 
 ---
 
-<audio class="deck-audio" src="../audio-codigo-cli/slide16.mp3"></audio>
+<audio class="deck-audio" src="../audio-codigo-cli/slide21.mp3"></audio>
 
 
 <h2 style="font-size:1.2em;">🏆 Ejemplo 8: Diploma personalizado</h2>
@@ -646,97 +779,67 @@ Que quede bonito para imprimir en A4."</code></pre>
 
 ---
 
-<audio class="deck-audio" src="../audio-codigo-cli/slide17.mp3"></audio>
+<audio class="deck-audio" src="../audio-codigo-cli/slide22.mp3"></audio>
 
 
-<h2>🔄 Flujo de trabajo con asistentes CLI</h2>
-<p class="sm">El proceso para crear materiales educativos con asistentes de código sigue siempre el mismo patrón. Una vez que lo interiorizas, puedes aplicarlo a cualquier tarea.</p>
+<h2>🔄 Flujo de trabajo con agentes</h2>
+<p class="sm">El ciclo completo, ya con todo lo aprendido. Úsalo siempre en este orden y casi nunca fallarás.</p>
 <div class="g2">
   <div>
-    <div class="card" style="margin-bottom:.3em;border-left:3px solid #10b981;">
-      <p>📝 <strong>1. Describe lo que necesitas</strong></p>
-      <p class="sm">Sé específico: formato, contenido, destinatarios, tono, colores. Cuanto más detalles des, mejor será el resultado.</p>
-    </div>
     <div class="card" style="margin-bottom:.3em;border-left:3px solid #3b82f6;">
-      <p>⚡ <strong>2. La IA lo genera</strong></p>
-      <p class="sm">En segundos obtienes un HTML, un documento o una app funcional. Revisa el resultado críticamente.</p>
+      <p>🧭 <strong>1. Plan: describe y pide el plan</strong></p>
+      <p class="sm">Sé específico: formato, contenido, destinatarios, tono. Pide la estrategia antes de tocar nada.</p>
     </div>
     <div class="card" style="margin-bottom:.3em;border-left:3px solid #f59e0b;">
-      <p>🔍 <strong>3. Revisa y evalúa</strong></p>
-      <p class="sm">¿Cumple con lo que pediste? ¿Falta algo? ¿El tono es el adecuado? Toma notas de lo que mejorar.</p>
+      <p>📎 <strong>2. Referencia tus ficheros</strong></p>
+      <p class="sm">Usa @para pasar tus PDFs, plantillas o imágenes. Si no se lo pasas, se los inventará.</p>
+    </div>
+    <div class="card" style="margin-bottom:.3em;border-left:3px solid #10b981;">
+      <p>🔨 <strong>3. Build: aprueba y ejecuta</strong></p>
+      <p class="sm">Con el plan OK, cambia a build y di "adelante". El material se genera en tu carpeta.</p>
     </div>
   </div>
   <div>
     <div class="card" style="margin-bottom:.3em;border-left:3px solid #ec4899;">
-      <p>✏️ <strong>4. Pide modificaciones</strong></p>
-      <p class="sm">"Cambia los colores", "añade más ejemplos", "reduce el texto". La IA itera sobre lo creado.</p>
+      <p>🔍 <strong>4. Revisa y evalúa</strong></p>
+      <p class="sm">¿Cumple con lo que pediste? ¿El tono es el adecuado? Abre el fichero y toma notas.</p>
     </div>
     <div class="card" style="margin-bottom:.3em;border-left:3px solid #8b5cf6;">
-      <p>✅ <strong>5. Publica o comparte</strong></p>
-      <p class="sm">Descarga el HTML, imprímelo, comparte el enlace o súbelo a tu web. El material está listo.</p>
+      <p>✏️ <strong>5. Itera con skills</strong></p>
+      <p class="sm">"Cambia los colores", "añade más ejemplos". Carga el skill adecuado para que mantenga el estilo.</p>
     </div>
     <div class="card" style="margin-bottom:.3em;border-left:3px solid #14b8a6;">
-      <p>📚 <strong>6. Guarda el prompt</strong></p>
-      <p class="sm">Los prompts buenos se reutilizan. Crea tu propia biblioteca de prompts para el próximo curso.</p>
+      <p>📚 <strong>6. Publica y guarda el prompt</strong></p>
+      <p class="sm">Imprime o comparte, y guarda los prompts que funcionaron: tu biblioteca para el próximo curso.</p>
     </div>
   </div>
 </div>
-<div class="tip">💡 <strong>Regla de oro:</strong> Describe como si hablaras con un compañero que necesita contexto. La IA no adivina, pero con buenas instrucciones hace maravillas.</div>
+<div class="tip">💡 <strong>Regla de oro:</strong> plan para pensar, build para ejecutar, @ para no inventar. La IA no adivina, pero con contexto hace maravillas.</div>
 
 ---
 
-<audio class="deck-audio" src="../audio-codigo-cli/slide18.mp3"></audio>
-
-
-<h2>🧠 Crea tus propios skills con AGENTS.md</h2>
-<p class="sm">OpenCode puede cargar <strong>skills personalizados</strong> que le indican cómo comportarse para cada tipo de tarea. Se definen en un archivo <code>AGENTS.md</code> en la raíz del proyecto.</p>
-<div class="g2" style="margin-top:.3em;">
-  <div class="pc" style="margin:0;">
-    <div class="pl">📝 Estructura de un skill en AGENTS.md</div>
-    <pre style="font-size:.5em;border-left-color:#8b5cf6;"><code>## Skill: presentacion-educativa
-&nbsp;
-Úsalo cuando te pidan crear una presentación.
-&nbsp;
-Eres un creador de presentaciones educativas
-profesionales. Sigue esta estructura exacta:
-&nbsp;
-- HTML con Reveal.js v4.6.1
-- Diapositivas en JS separado
-- Estilo: cards, g2, exp, tip, tags
-- Audio narrado con edge-tts</code></pre>
-    <div class="ftr"><span class="tb op">OpenCode</span> · AGENTS.md · Skill personalizado</div>
-  </div>
-  <div class="exp" style="background:#f5f3ff;border-color:#e9d5ff;">
-    <div class="pl">💡 Ventajas</div>
-    <ul class="exp-list">
-      <li>✅ Le dices a OpenCode EXACTAMENTE cómo quieres que trabaje</li>
-      <li>✅ Reutilizable: cada vez que cargues el skill, sigue las mismas reglas</li>
-      <li>✅ Puedes tener skills para: documentos, juegos, horarios, exámenes, webs, correos</li>
-      <li>✅ El skill incluye estructura, estilo visual, tono, formato y ejemplos</li>
-      <li>✅ Compártelo con otros docentes: el skill viaja con el proyecto</li>
-    </ul>
-  </div>
-</div>
-<div class="tip">📌 <strong>Ejemplo:</strong> este proyecto tiene un AGENTS.md con skills para presentaciones educativas, añadir al índice y generar TXT de infografías.</div>
-
----
-
-<audio class="deck-audio" src="../audio-codigo-cli/slide19.mp3"></audio>
+<audio class="deck-audio" src="../audio-codigo-cli/slide23.mp3"></audio>
 
 
 <h2>✨ En resumen</h2>
-<div class="g2" style="font-size:.8em;">
+<div class="g3" style="font-size:.8em;">
   <div class="card" style="text-align:center;border-top:4px solid #10b981;">
-    <p style="font-size:1.5em;margin:0;">🟢</p>
-    <p><strong>OpenCode</strong> — La recomendada</p>
-    <p class="sm">✅ 100% gratuita · ✅ Skills · ✅ Sin límites · ✅ Open source</p>
+    <p style="font-size:1.3em;margin:0;">🟢🐋</p>
+    <p><strong>OpenCode + Freebuff</strong></p>
+    <p class="sm">Los dos agentes gratuitos para crear materiales desde la terminal</p>
   </div>
-  <div class="card" style="border-top:4px solid #94a3b8;text-align:center;">
-    <p style="font-size:1.3em;margin:0;">🔵 🟡 🟣</p>
-    <p><strong>Alternativas con capa gratis</strong></p>
-    <p class="sm">Freebuff · Codex CLI · Claude Code · Buenos para probar</p>
+  <div class="card" style="text-align:center;border-top:4px solid #3b82f6;">
+    <p style="font-size:1.3em;margin:0;">🧭🔨</p>
+    <p><strong>Plan y build</strong></p>
+    <p class="sm">Primero propone sin tocar nada; después ejecuta con tu permiso</p>
+  </div>
+  <div class="card" style="text-align:center;border-top:4px solid #8b5cf6;">
+    <p style="font-size:1.3em;margin:0;">📎🧩</p>
+    <p><strong>@ y skills</strong></p>
+    <p class="sm">Referencia tus ficheros y activa especialistas con AGENTS.md</p>
   </div>
 </div>
 <hr style="margin:.4em 0;">
+<p style="text-align:center;font-size:.7em;">Instala (<code>npm i -g</code>) · Abre en tu carpeta · Pide en plan · Ejecuta en build · Revisa</p>
 <p style="text-align:center;">📄 Documentos · 📊 Presentaciones · 📅 Horarios · ✉️ Correos · 📱 Apps · 🎮 Juegos · ✏️ Exámenes</p>
 <p style="text-align:center;font-size:.45em;color:#94a3b8;margin-top:.4em;">CC BY-SA 4.0 · Sergi Garcia Barea · Octubre 2026</p>
